@@ -18,7 +18,7 @@ const caveat = Caveat({
 
 export const metadata: Metadata = {
   title: "Rubina Carlson",
-  description: "AI builder. Content and B2B growth strategist. Head of Marketing at 90 Seconds.",
+  description: "AI builder. Content and B2B growth strategist. Head of Marketing Transformation and Growth at Torrens Health.",
 };
 
 export default function RootLayout({

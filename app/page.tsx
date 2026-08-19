@@ -6,7 +6,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 export const metadata: Metadata = {
   title: "Rubina Carlson — Marketing leader. AI builder. Storyteller.",
   description:
-    "Head of Marketing at 90 Seconds. 15+ years across tech, tourism and higher education. Building AI tools to make marketing teams punch above their weight.",
+    "Head of Marketing Transformation and Growth at Torrens Health. 15+ years across tech, tourism, higher education and healthcare. Building AI tools to make marketing teams punch above their weight.",
 };
 
 const EMAIL = "rubina.carlson@gmail.com";
@@ -32,10 +32,10 @@ export default function Home() {
               <span className="text-soft-blue">AI builder.</span> Storyteller.
             </p>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-navy/80">
-              15+ years of marketing experience across tech, tourism and higher
-              education. Currently Head of Marketing at 90 Seconds, leading the
-              global marketing team from APAC and building AI-augmented tools
-              for the function.
+              15+ years of marketing experience across tech, tourism, higher
+              education and healthcare. Head of Marketing Transformation and
+              Growth at Torrens Health, leading the marketing team from Adelaide
+              and building AI into how the function works.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <a
@@ -73,18 +73,28 @@ export default function Home() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85 max-w-3xl">
             <p>
-              I&apos;m Head of Marketing at 90 Seconds. We help enterprise
-              brands create video globally at scale.
+              I&apos;m Head of Marketing Transformation and Growth at Torrens
+              Health, an Australian healthcare and support services group. I am
+              based in Adelaide.
             </p>
             <p>
-              I lead the global marketing team from APAC, and collaborate with
-              sales counterparts across APAC, US, UK and EMEA on global GTM.
+              I lead the marketing team across digital and AI, communications,
+              content and engagement, and marketing projects.
             </p>
             <p>
-              The work splits two ways. Traditional growth marketing: inbound,
-              performance, content, brand. And AI-augmented operations: I
-              prototype tools in Replit and Claude Code, and partner with our
-              VP of Product on the GTM OS, our internal operations platform.
+              The job is to make marketing something the whole business can use.
+              Clear priorities instead of a queue of requests. Customer feedback
+              and market intelligence that reach the people making the
+              decisions. Growth work tied to what the business is actually
+              trying to do. And AI built into the everyday, so a small team
+              covers a lot of ground.
+            </p>
+            <p>
+              Before this I was Head of Marketing at 90 Seconds, leading the
+              global marketing team from APAC. I owned inbound end to end and
+              grew it into $7.6M USD in pipeline and $1.6M USD closed. I
+              prototype in Replit and Claude Code, and I built AI tools my team
+              used every day.
             </p>
             <p>
               Outside the day job, I&apos;ve been a Director of Digital
@@ -108,15 +118,15 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-2">
           <ProofCard
             title="Building AI tools at 90 Seconds"
-            role="Head of Marketing · 2024 – present"
-            body="Built 90Labs, a sales-enablement workspace hosting 29+ assets and a Pitch Builder used daily by the global sales team. Helping build out the GTM OS, our internal operations platform, alongside our VP of Product."
+            role="Head of Marketing · 2024 – 2026"
+            body="Built 90Labs, a sales-enablement workspace hosting 29+ assets, and a Pitch Builder in beta with the global sales team. Helped build out the GTM OS, the internal operations platform, alongside the VP of Product."
             href="/work/90-seconds"
             accent="soft-blue"
           />
           <ProofCard
-            title="$5M pipeline at 90 Seconds"
+            title="$7.6M pipeline at 90 Seconds"
             role="Head of Marketing · 2024 – 2026"
-            body="$5M in pipeline opportunities through inbound lead generation and performance optimisation across HubSpot, paid, and content."
+            body="$7.6M USD in pipeline and $1.6M USD closed through inbound lead generation and performance optimisation across HubSpot, paid, and content."
             href="/work/90-seconds#pipeline"
           />
           <ProofCard
@@ -139,42 +149,6 @@ export default function Home() {
           >
             See all work →
           </Link>
-        </div>
-      </section>
-
-      {/* Playbook resource */}
-      <section className="mx-auto max-w-5xl px-6 pb-20 sm:pb-24">
-        <div className="rounded-lg border border-soft-blue/40 bg-soft-blue/[0.06] p-8 sm:p-12">
-          <div className="grid gap-8 md:grid-cols-[3fr_2fr] md:items-center">
-            <div>
-              <p className="text-sm uppercase tracking-wider text-soft-blue font-semibold">
-                Free resource · built with Claude Code
-              </p>
-              <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-navy">
-                The Marketing Playbook.
-              </h2>
-              <p className="mt-4 text-lg leading-relaxed text-navy/80">
-                A practical, no-code guide for any B2B marketer. Capture how
-                your marketing works, then use AI to help you deliver it. It is
-                the clearest example of what I mean when I say I build with AI
-                every day.
-              </p>
-            </div>
-            <div className="flex flex-col gap-3 sm:items-start md:items-end">
-              <Link
-                href="/marketing-playbook"
-                className="inline-block bg-crimson text-cream px-6 py-3 rounded-md font-medium hover:bg-crimson-dark transition"
-              >
-                Read the playbook →
-              </Link>
-              <a
-                href="/Marketing-Playbook-Guide.pdf"
-                className="text-sm font-medium text-navy/70 hover:text-crimson underline-offset-4 hover:underline"
-              >
-                Or download the PDF
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 

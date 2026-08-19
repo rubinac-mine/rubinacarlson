@@ -6,7 +6,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 export const metadata: Metadata = {
   title: "About — Rubina Carlson",
   description:
-    "15+ years in marketing across tech, tourism and higher education. Now leading the global marketing function at 90 Seconds from APAC and building AI tools from the marketing seat.",
+    "15+ years in marketing across tech, tourism, higher education and healthcare. Now Head of Marketing Transformation and Growth at Torrens Health, and building AI tools from the marketing seat.",
 };
 
 const EMAIL = "rubina.carlson@gmail.com";
@@ -91,9 +91,10 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85">
             <p>
-              Adelaide-based, 15+ years in marketing across three very
+              Adelaide-based, 15+ years in marketing across four very
               different sectors. Tourism at SeaLink Travel Group. Agency at
-              Refuel Creative. Tech and SaaS at 90 Seconds.
+              Refuel Creative. Tech and SaaS at 90 Seconds. Healthcare at
+              Torrens Health.
             </p>
             <p>
               The through-line across all three: small teams, limited budgets,
@@ -103,8 +104,9 @@ export default function About() {
               Refuel, won the 2023 HubSpot Impact Award for Platform
               Excellence after a comprehensive HubSpot rebuild for K-TIG. At
               90 Seconds, generated{" "}
-              <span className="text-crimson">$5M in pipeline opportunities</span>{" "}
-              since June 2024 and shipped AI tooling from the marketing seat.
+              <span className="text-crimson">$7.6M USD in pipeline</span>{" "}
+              and $1.6M USD closed since June 2024, and shipped AI tooling from
+              the marketing seat.
             </p>
             <p>
               Outside the day job, ten years as a Director of Digital
@@ -121,19 +123,25 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85">
             <p>
-              Head of Marketing at 90 Seconds, leading the global marketing
-              function from APAC. The team is APAC-based. The work covers the
-              business globally, partnering with sales counterparts in the
-              US, UK and EMEA on go-to-market.
+              Head of Marketing Transformation and Growth at Torrens Health, an
+              Australian healthcare and support services group. Based in
+              Adelaide. I lead the marketing team across digital and AI,
+              communications, content and engagement, and marketing projects.
+            </p>
+            <p>
+              Before this, Head of Marketing at 90 Seconds, leading the global
+              marketing function from APAC. The team was APAC-based. The work
+              covered the business globally, partnering with sales counterparts
+              in the US, UK and EMEA on go-to-market.
             </p>
             <p>
               Alongside the marketing work, I build. Replit, Claude Code and
-              the Anthropic API are daily tools. Live builds include 90Labs, a
+              the Anthropic API are daily tools. At 90 Seconds I built 90Labs, a
               sales-enablement workspace with 29+ assets and a Pitch Builder in
-              beta with the global sales team. Contributed to the GTM OS, an
-              internal operations platform, alongside our VP of Product.
-              Configured Scout, the 90 Seconds HubSpot Customer Agent. Migrated
-              300+ pages using an AI-scored content inventory and an
+              beta with the global sales team. I contributed to the GTM OS, an
+              internal operations platform, alongside the VP of Product. I
+              configured Scout, the 90 Seconds HubSpot Customer Agent, and
+              migrated 300+ pages using an AI-scored content inventory and an
               Anthropic-API-powered automated migrator.
             </p>
             <p>

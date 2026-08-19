@@ -6,7 +6,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 export const metadata: Metadata = {
   title: "90 Seconds — Rubina Carlson",
   description:
-    "Head of Marketing at 90 Seconds since December 2023. Leading the global marketing function from APAC across brand, website, pipeline, and AI builds.",
+    "Head of Marketing at 90 Seconds, December 2023 to August 2026. Led the global marketing function from APAC across brand, website, pipeline, and AI builds.",
 };
 
 const EMAIL = "rubina.carlson@gmail.com";
@@ -30,16 +30,16 @@ export default function NinetySeconds() {
       {/* Hero */}
       <section className="mx-auto max-w-5xl px-6 pt-8 pb-12">
         <p className="text-sm uppercase tracking-wider text-crimson font-semibold">
-          Head of Marketing · December 2023 – Present · Global
+          Head of Marketing · December 2023 – August 2026 · Global
         </p>
         <h1 className="mt-4 text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[0.95] text-navy">
           90 Seconds.
         </h1>
         <p className="mt-8 text-2xl sm:text-3xl leading-snug max-w-3xl text-navy">
-          Leading the global marketing function from APAC.{" "}
+          Led the global marketing function from APAC.{" "}
           <span className="text-crimson">
-            New brand, new website, $5M in pipeline. And a stack of AI builds
-            alongside.
+            New brand, new website, $7.6M USD in pipeline. And a stack of AI
+            builds alongside.
           </span>
         </p>
       </section>
@@ -48,7 +48,7 @@ export default function NinetySeconds() {
       <section className="bg-navy text-cream">
         <div className="mx-auto max-w-5xl px-6 py-16">
           <div className="grid gap-10 sm:grid-cols-3 text-center">
-            <Metric value="$5M" label="pipeline opportunities since June 2024" />
+            <Metric value="$7.6M" label="USD pipeline since June 2024" />
             <Metric value="300+" label="pages migrated via AI agents" />
             <Metric value="2 months" label="brand and website delivered" />
           </div>
@@ -145,7 +145,7 @@ export default function NinetySeconds() {
           <p>
             Generated{" "}
             <span className="text-crimson font-semibold">
-              $5M in pipeline opportunities
+              $7.6M USD in pipeline and $1.6M USD closed
             </span>{" "}
             since June 2024 through inbound, paid, ABM, lifecycle and field.
             That number spans all channels. Not attributed to a single

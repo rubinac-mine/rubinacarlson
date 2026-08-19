@@ -29,11 +29,11 @@ const projects: Project[] = [
   {
     title: "90 Seconds",
     role: "Head of Marketing",
-    year: "2023 – present",
+    year: "2023 – 2026",
     outcome:
-      "Leading the global marketing function from APAC. New brand and website delivered in the first two months. $5M in pipeline opportunities since June 2024 across inbound, paid, ABM, lifecycle and field.",
+      "Led the global marketing function from APAC. New brand and website delivered in the first two months. $7.6M USD in pipeline and $1.6M USD closed since June 2024 across inbound, paid, ABM, lifecycle and field.",
     href: "/work/90-seconds",
-    metric: "$5M",
+    metric: "$7.6M",
     metricLabel: "pipeline since June 2024",
   },
   {
