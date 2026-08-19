@@ -6,6 +6,11 @@ export const metadata: Metadata = {
     "Rubina Carlson — your next Senior Growth Marketing Manager at Shippit.",
   description:
     "Rubina Carlson, your next Senior Growth Marketing Manager at Shippit. A people leader, a marketer still genuinely on the tools, and an AI builder who lifts a whole team's AI adoption by example.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

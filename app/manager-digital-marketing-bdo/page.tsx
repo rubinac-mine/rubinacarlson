@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "Rubina Carlson — your next Manager, Digital Marketing at BDO.",
   description:
     "Rubina Carlson, your next Manager, Digital Marketing at BDO. A two-time HubSpot Impact Award winner who has spent fifteen years inside the professional-services buyer mindset.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

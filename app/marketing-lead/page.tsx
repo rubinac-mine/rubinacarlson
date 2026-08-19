@@ -4,6 +4,11 @@ export const metadata: Metadata = {
   title: "For BDO. Rubina Carlson.",
   description:
     "Rubina Carlson in the Marketing Lead seat at BDO. A B2B marketing leader who builds disciplined programmes, lifts capability, and ships with AI.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

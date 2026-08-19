@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "Rubina Carlson — your next Partner Marketing Manager at Square.",
   description:
     "Rubina Carlson, your next Partner Marketing Manager at Square. A three-time HubSpot Impact Award winner who grows B2B platforms through partners, channels and ecosystems.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

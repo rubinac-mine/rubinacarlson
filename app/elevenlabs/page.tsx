@@ -4,6 +4,11 @@ export const metadata: Metadata = {
   title: "For ElevenLabs. Rubina Carlson.",
   description:
     "Rubina Carlson in the B2B Marketing - ANZ seat at ElevenLabs. A marketer who lives inside the AI stack she would be hired to market.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

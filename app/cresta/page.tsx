@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "For Cresta. Rubina Carlson.",
   description:
     "Rubina Carlson in the APAC Marketing Manager seat at Cresta. A marketer who builds with the technology her customers are buying.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

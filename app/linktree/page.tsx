@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "For Linktree. Rubina Carlson.",
   description:
     "Rubina Carlson in the Growth Marketing Manager (SEO, AEO) seat at Linktree. A content strategist who builds with AI, not just writes about it.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

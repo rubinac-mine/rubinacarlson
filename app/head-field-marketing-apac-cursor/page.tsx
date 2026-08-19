@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "Rubina Carlson — your next Head of Field Marketing, APAC at Cursor.",
   description:
     "Rubina Carlson, your next Head of Field Marketing, APAC at Cursor. A player-coach who builds with AI daily, grew her last team from two to four with two HubSpot Impact Awards behind them, and has run South Australia's largest marketing conference for the past nine years.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

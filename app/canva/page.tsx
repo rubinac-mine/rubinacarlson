@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "Rubina Carlson — your next Senior B2B PMM, Vertical Strategy at Canva.",
   description:
     "Rubina Carlson, your next Senior B2B PMM, Vertical Strategy at Canva. A B2B marketing leader with direct work across all three of your target verticals, who builds with the AI stack your enterprise buyers are evaluating.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "Rubina Carlson — your next Marketing & Communications Advisor at GHD.",
   description:
     "Rubina Carlson, your next Marketing & Communications Advisor at GHD. A two-time HubSpot Impact Award winner with a working AI-builder toolkit, embedding AI into how the marketing function runs.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

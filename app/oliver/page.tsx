@@ -4,6 +4,11 @@ export const metadata: Metadata = {
   title: "For OLIVER. Rubina Carlson.",
   description:
     "Rubina Carlson on the Director, Marketing Technology & Gen-AI Solutions (APAC) role at OLIVER. A marketer who builds the AI she would otherwise be asking someone else to deploy.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

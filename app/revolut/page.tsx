@@ -4,6 +4,11 @@ export const metadata: Metadata = {
   title: "For Revolut. Rubina Carlson.",
   description:
     "Rubina Carlson in the Marketing Manager seat for Revolut Business, Australia. A senior B2B growth marketer choosing closer to the campaigns, not further away.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";

@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "For the Marketing Manager role. Rubina Carlson.",
   description:
     "Rubina Carlson in the Marketing Manager seat at WEX. A growth and lifecycle marketer who builds with the AI tools her team needs in production.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 const EMAIL = "rubina.carlson@gmail.com";
