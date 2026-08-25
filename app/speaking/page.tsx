@@ -17,9 +17,23 @@ type Entry = {
   date: string;
   description: string;
   href: string;
+  video?: { id: string; title: string };
 };
 
 const podcasts: Entry[] = [
+  {
+    title: "We asked 8 B2B marketers what's actually worth the money",
+    outlet: "The B2B Playbook, episode 234",
+    date: "August 2026",
+    description:
+      "Interviewed at the Generate summit on where B2B budget is actually worth spending. Train your AI properly, keep the humans, and turn sales-call objections into content.",
+    href: "https://theb2bplaybook.com/worth-the-money-b2b-marketing",
+    video: {
+      id: "J-piwDDRgQQ",
+      title:
+        "We Spent 24 Hours in a B2B Marketing Summit (Vlog), The B2B Playbook",
+    },
+  },
   {
     title: "Why every marketer is already a prompt engineer",
     outlet: "xGrowth podcast",
@@ -242,6 +256,24 @@ function EntryCard({ entry, kind }: { entry: Entry; kind: string }) {
       <p className="mt-3 text-base leading-relaxed text-navy/85">
         {entry.description}
       </p>
+      {entry.video && (
+        <figure className="mt-5">
+          <div className="overflow-hidden rounded-lg border border-navy/10 bg-navy/[0.06]">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${entry.video.id}`}
+              title={entry.video.title}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              className="block aspect-video w-full"
+            />
+          </div>
+          <figcaption className="mt-2 text-sm text-navy/60 italic">
+            The vlog cut, filmed on the floor at the summit.
+          </figcaption>
+        </figure>
+      )}
     </article>
   );
 }
