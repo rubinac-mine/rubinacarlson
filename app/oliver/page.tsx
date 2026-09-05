@@ -236,7 +236,7 @@ export default function OliverPage() {
               now handles incoming
               customer service queries with AI in production. I migrated a
               300+ page website using an AI-scored content inventory and an
-              automated migrator. My lane is problem framing and rapid
+              automated migrator. I'm strongest at problem framing and rapid
               prototyping with AI tooling, not deep engineering. For a
               practice whose product is helping clients deploy AI into
               marketing operations, having a regional leader who can build

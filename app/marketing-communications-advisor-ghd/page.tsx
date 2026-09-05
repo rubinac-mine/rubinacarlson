@@ -358,8 +358,8 @@ export default function GHDPage() {
               29+ assets, with a Pitch Builder now in beta with the global
               sales team. I led the 300+ page website migration using
               Anthropic-API agents. I configured the HubSpot Customer Agent so
-              inbound queries are now handled with AI as a first touch. My
-              lane is problem framing and rapid prototyping with Replit,
+              inbound queries are now handled with AI as a first touch. I'm
+              strongest at problem framing and rapid prototyping with Replit,
               Claude Code and the Anthropic API. Not deep engineering. For a
               marketing function set up to own how AI gets embedded in its own
               workflows, that double fluency is genuinely useful.

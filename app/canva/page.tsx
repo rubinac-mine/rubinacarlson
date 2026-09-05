@@ -468,7 +468,7 @@ export default function CanvaPage() {
               configured and shipped the HubSpot Customer Agent, now
               handling incoming customer service queries with AI in
               production. I designed the 300+ page website migration
-              system on the Anthropic API. My lane is problem framing and
+              system on the Anthropic API. I'm strongest at problem framing and
               rapid prototyping with AI, not deep engineering. Canva is
               a creative AI platform. The stack the team recommends to
               customers is the stack I already live in.

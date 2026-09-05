@@ -367,7 +367,7 @@ export default function BDOPage() {
               with the global sales team. I led the 300+ page website
               migration using Anthropic-API agents. I configured the HubSpot
               Customer Agent so inbound queries are now handled with AI as a
-              first touch. My lane is problem framing and rapid prototyping
+              first touch. I'm strongest at problem framing and rapid prototyping
               with AI, not deep engineering. BDO is advising clients who are
               weighing how AI changes their business. The double fluency,
               marketing AI-enabled products and building with AI daily, is

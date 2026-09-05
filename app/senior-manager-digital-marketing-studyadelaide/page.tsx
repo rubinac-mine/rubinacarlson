@@ -384,7 +384,7 @@ export default function StudyAdelaidePage() {
               with Replit, Claude Code and the Anthropic API: a 300+ page
               website migration run by Anthropic-API agents, a HubSpot Customer
               Agent handling inbound as a first touch, and content built to be
-              found in answer engines, not just search. My lane is problem
+              found in answer engines, not just search. I'm strongest at problem
               framing and rapid prototyping with AI, not deep engineering, and
               that means I can bring a team along rather than outsource the
               thinking.

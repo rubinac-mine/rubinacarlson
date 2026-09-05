@@ -264,7 +264,7 @@ export default function RevolutPage() {
               Product, integrating CRM and SEMrush data to automate market
               mapping and content coverage. I built 90Labs, a live
               sales-enablement platform in beta rollout with the global sales
-              team. My lane is problem framing and rapid prototyping with AI
+              team. I'm strongest at problem framing and rapid prototyping with AI
               tooling. For a fintech building heavily with AI, having a
               marketer in the regional seat who ships her own tooling earns
               its keep.

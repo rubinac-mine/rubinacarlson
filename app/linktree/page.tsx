@@ -278,7 +278,7 @@ export default function LinktreePage() {
               AEO is a brand-new specialism. Career SEOs are still
               learning to prompt. I have spent the past two years
               building practical AI tooling in Replit, Claude Code and
-              the Anthropic API. My lane is problem framing and
+              the Anthropic API. I'm strongest at problem framing and
               prompting, not deep engineering. The stack the answer
               engines run on is the stack I already live in.
             </p>
@@ -316,8 +316,8 @@ export default function LinktreePage() {
             </p>
 
             <p>
-              An honest read on the specialism. My 15+ years sit in the
-              organic growth lane: HubSpot, inbound, lifecycle,
+              An honest read on the specialism. My 15+ years are in
+              organic growth: HubSpot, inbound, lifecycle,
               conversion, three HubSpot Impact Awards. I have not been a
               career SEO content strategist. The bridge is the
               organic-growth depth, the AI-builder fluency that career

@@ -255,7 +255,7 @@ export default function CrestaPage() {
               workspace hosting 29+ assets, with a custom Pitch Builder
               in beta rollout to the global sales team. I migrated a 300+
               page website using an AI-scored content inventory and an
-              automated migrator on the Anthropic API. My lane is problem
+              automated migrator on the Anthropic API. I'm strongest at problem
               framing and rapid prototyping with AI, not deep
               engineering. Cresta sells enterprise AI. The stack the team
               recommends to customers is the stack I already live in.

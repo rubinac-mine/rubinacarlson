@@ -228,7 +228,7 @@ export default function ElevenLabsPage() {
               in flight. Working with our VP of Product I contribute to
               the internal GTM operations platform he architected, which
               integrates HubSpot and SEMrush data to automate market
-              mapping. My lane is problem framing and rapid prototyping
+              mapping. I'm strongest at problem framing and rapid prototyping
               with AI, not deep engineering. ElevenLabs sells voice AI.
               The stack the team recommends to customers is the stack I
               already live in.
