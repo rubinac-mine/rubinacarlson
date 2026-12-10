@@ -82,6 +82,15 @@ const press: Entry[] = [
 
 const conference: Entry[] = [
   {
+    title:
+      "Inside 90Labs: A Marketer's Guide to Building AI Tools (Without Becoming an Engineer)",
+    outlet: "Digital Adelaide 2026",
+    date: "August 2026",
+    description:
+      "Speaker in the B2B stream at Adelaide Oval. On AI enablement in marketing: how I built 90Labs, an AI sales-enablement workspace, with Claude Code and Replit. No engineers needed. What other marketing teams can take and reuse.",
+    href: "https://digitaladl.au/sessions/2026/rubina-carlson-inside-90labs",
+  },
+  {
     title: "B2B session, Digital Adelaide 2025",
     outlet: "Digital Adelaide",
     date: "2025",
@@ -156,7 +165,7 @@ export default function Speaking() {
               >
                 Digital Adelaide case study
               </Link>
-              . Confirmed on the 2026 lineup as a speaker.
+              . Back on stage as a speaker in 2026.
             </p>
           </div>
         </div>
