@@ -6,7 +6,7 @@ import { SiteHeader } from "@/app/components/SiteHeader";
 export const metadata: Metadata = {
   title: "About — Rubina Carlson",
   description:
-    "15+ years in marketing across tech, tourism, higher education and healthcare. Now Head of Marketing Transformation and Growth at Torrens Health, and building AI tools from the marketing seat.",
+    "I've spent 15+ years in marketing across tourism, agency, tech and healthcare. I'm now Head of Marketing Transformation and Growth at Torrens Health, and I build the AI tools my team uses.",
 };
 
 const EMAIL = "rubina.carlson@gmail.com";
@@ -91,30 +91,32 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85">
             <p>
-              Adelaide-based, 15+ years in marketing across four very
-              different sectors. Tourism at SeaLink Travel Group. Agency at
-              Refuel Creative. Tech and SaaS at 90 Seconds. Healthcare at
-              Torrens Health.
+              I&apos;m Adelaide-based, with 15+ years in marketing across four
+              very different sectors: tourism at SeaLink Travel Group, agency
+              at Refuel Creative, tech and SaaS at 90 Seconds, and healthcare
+              at Torrens Health.
             </p>
             <p>
-              The through-line across all three: small teams, limited budgets,
-              against real numbers. At SeaLink, took the Bruny Island NPS from{" "}
-              <span className="text-crimson">−50 to +10</span> launching a
-              new ferry service into a community that did not want it. At
-              Refuel, won the 2023 HubSpot Impact Award for Platform
-              Excellence after a comprehensive HubSpot rebuild for K-TIG. At
-              90 Seconds, generated{" "}
+              Every one of those roles ran on a small team and a tight budget,
+              and every one was measured on a real number. At SeaLink I took
+              the Bruny Island NPS from{" "}
+              <span className="text-crimson">−50 to +10</span>, launching a
+              new ferry service into a community that did not want it. The
+              K-TIG rebuild at Refuel won the 2023 HubSpot Impact Award for
+              Platform Excellence. At 90 Seconds I owned inbound end to end
+              and grew it into{" "}
               <span className="text-crimson">$7.6M USD in pipeline</span>{" "}
-              and $1.6M USD closed since June 2024, and shipped AI tooling from
-              the marketing seat.
+              and $1.6M USD closed between June 2024 and July 2026, and I
+              built AI tooling my team used day to day.
             </p>
             <p>
-              Outside the day job, ten years as a Director of Digital
-              Adelaide. Grew the conference from 40 delegates in a UniSA
-              tutorial room to 200+ at Adelaide Oval. Lectured in marketing
-              at UniSA and TAFE SA on and off since 2011. Delivered the first
-              tertiary social media course in Australia at TAFE SA in 2011,
-              well before the creator economy made it obvious.
+              Outside the day job, I spent ten years as a Director of Digital
+              Adelaide. I grew the conference from 40 delegates in a UniSA
+              tutorial room to 270 at Adelaide Oval, and into the largest
+              marketing conference in the state. I lectured in marketing at
+              UniSA and TAFE SA for seven years. In 2011 I delivered the first
+              tertiary social media course in Australia at TAFE SA, well
+              before the creator economy made it an obvious thing to teach.
             </p>
           </div>
 
@@ -123,31 +125,31 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85">
             <p>
-              Head of Marketing Transformation and Growth at Torrens Health, an
-              Australian healthcare and support services group. Based in
-              Adelaide. I lead the marketing team across digital and AI,
-              communications, content and engagement, and marketing projects.
+              I&apos;m Head of Marketing Transformation and Growth at Torrens
+              Health, an Australian healthcare and support services group. I
+              lead the marketing team across digital and AI, communications,
+              content and engagement, and marketing projects.
             </p>
             <p>
-              Before this, Head of Marketing at 90 Seconds, leading the global
-              marketing function from APAC. The team was APAC-based. The work
-              covered the business globally, partnering with sales counterparts
-              in the US, UK and EMEA on go-to-market.
+              Before this I was Head of Marketing at 90 Seconds, leading the
+              global marketing function from Adelaide. The team sat in APAC.
+              The work covered the business globally, so I partnered with
+              sales counterparts in the US, UK and EMEA on go-to-market.
             </p>
             <p>
               Alongside the marketing work, I build. Replit, Claude Code and
-              the Anthropic API are daily tools. At 90 Seconds I built 90Labs, a
-              sales-enablement workspace with 29+ assets and a Pitch Builder in
-              beta with the global sales team. I contributed to the GTM OS, an
-              internal operations platform, alongside the VP of Product. I
-              configured Scout, the 90 Seconds HubSpot Customer Agent, and
-              migrated 300+ pages using an AI-scored content inventory and an
-              Anthropic-API-powered automated migrator.
+              the Anthropic API are daily tools. At 90 Seconds I built 90Labs,
+              a sales-enablement workspace with 29+ assets and a Pitch Builder
+              that was in beta rollout with the global sales team when I left.
+              I contributed to the GTM OS, an internal operations platform,
+              alongside the VP of Product. I configured Scout, the 90 Seconds
+              HubSpot Customer Agent, and I migrated 300+ pages with an
+              AI-scored content inventory and a fleet of Anthropic API agents.
             </p>
             <p>
               The two things feed each other. The marketing work tells me what
-              the team actually needs. The build work means I can ship the
-              thing rather than write a brief for someone else to ship.
+              the team actually needs. The building means I can put it in
+              their hands myself.
             </p>
           </div>
 
@@ -156,20 +158,21 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg leading-relaxed text-navy/85">
             <p>
-              Long-cycle positioning beats short-cycle pipeline pressure.
-              The temptation in any marketing seat is to chase the quarter.
-              The work that compounds is the work that earns the right to a
+              I back long-cycle positioning over short-cycle pipeline
+              pressure. The temptation in any marketing job is to chase the
+              quarter. The work that compounds is the work that earns you a
               conversation 18 months from now.
             </p>
             <p>
-              Less template, more bespoke. AI lets a small team punch well
-              above its weight, but only if you use the time to think
-              harder, not to ship more sameness faster.
+              I&apos;d rather build something bespoke than fill in a template.
+              AI lets a small team do the work of a much bigger one, but only
+              if you spend the time it gives back thinking harder, not
+              shipping more sameness faster.
             </p>
             <p>
-              Build the thing rather than commission a brief. Most of the
-              best ideas die in the gap between strategy and execution. The
-              AI tools collapse that gap.
+              I build the thing rather than commission a brief. Most of the
+              best ideas die in the gap between strategy and execution, and
+              the AI tools collapse that gap.
             </p>
           </div>
         </div>
@@ -181,8 +184,8 @@ export default function About() {
           The stack.
         </h2>
         <p className="text-lg text-navy/70 mb-12 max-w-2xl">
-          What I use day to day. Not exhaustive. Updated when the workflow
-          shifts.
+          This is what I use day to day. It&apos;s not exhaustive, and I update
+          it when the way I work shifts.
         </p>
         <div className="space-y-10">
           {stack.map((group) => (
