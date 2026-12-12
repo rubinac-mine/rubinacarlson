@@ -178,6 +178,23 @@ export default function Speaking() {
         </h2>
         <div className="space-y-6 text-lg leading-relaxed text-navy/85">
           <p>
+            <strong className="text-navy">
+              Guest practitioner,{" "}
+              <a
+                href="https://www.acam.ai/ai-ready-for-marketers"
+                target="_blank"
+                rel="noopener"
+                className="text-crimson hover:underline underline-offset-4"
+              >
+                AI-Ready for Marketers
+              </a>
+              , Australian Centre for AI in Marketing (ACAM)
+            </strong>
+            , December 2026. A guest session on how my team actually uses AI. Shared
+            agents and skills the whole team draws on, plus individual
+            orchestrators each marketer runs for their own work.
+          </p>
+          <p>
             <strong className="text-navy">Lecturer, UniSA Creative</strong>{" "}
             (University of South Australia), 2016 to 2018. Postgraduate
             social media management course as part of the Graduate Diploma
