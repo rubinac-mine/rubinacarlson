@@ -37,7 +37,7 @@ const podcasts: Entry[] = [
   {
     title: "Why every marketer is already a prompt engineer",
     outlet: "xGrowth podcast",
-    date: "2025",
+    date: "November 2025",
     description:
       "On AI, prompt engineering, and the marketing function that's already practising both without naming it.",
     href: "https://xgrowth.com.au/podcast/why-every-marketer-is-already-a-prompt-engineer-with-rubina-carlson/",
@@ -45,7 +45,7 @@ const podcasts: Entry[] = [
   {
     title: "Social strategy with Rubina Carlson",
     outlet: "TechSoup Connect South Australia",
-    date: "2021",
+    date: "May 2021",
     description:
       "Webinar on social strategy for non-profits, delivered through the TechSoup community.",
     href: "https://events.techsoup.org/events/details/techsoup-techsoup-connect-south-australia-presents-social-strategy-with-rubina-carlson/",
@@ -53,7 +53,7 @@ const podcasts: Entry[] = [
   {
     title: "Be prepared for a career in digital marketing",
     outlet: "The Dobcast",
-    date: "2019",
+    date: "April 2019",
     description:
       "On building a career in digital marketing, with notes for early-career marketers entering the field.",
     href: "https://castro.fm/episode/nHOr49",
@@ -93,7 +93,7 @@ const conference: Entry[] = [
   {
     title: "B2B session, Digital Adelaide 2025",
     outlet: "Digital Adelaide",
-    date: "2025",
+    date: "July 2025",
     description:
       "Speaker in the B2B stream at Adelaide Oval. Session on growth marketing in a global SaaS function.",
     href: "https://digitaladl.au/sessions/2025/d1-b2b-s3-rubina-carlson/",
